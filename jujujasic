@@ -12391,7 +12391,7 @@ do
 
         local do_center_panel = LPH_JIT_MAX(function(dt)
             local old = text3["Text"]
-            local new = local_reloading and "reloading" or local_following and "following" or stomping and "stomping" or purchasing and "purchasing" or (in_void or in_void == nil) and "void" or "unsafe" or local_parts["ForceField"] and "invulnerable"
+            local new = local_reloading and "reloading" or local_following and "following" or stomping and "stomping" or purchasing and "purchasing" or (in_void or in_void == nil) and "void" or "safe" or local_parts["ForceField"] and "invulnerable"
             text3["Text"] = new
             if old ~= new then
                 tween(text3, {["Transparency"] = 0.35}, linear, out, 0.09)
